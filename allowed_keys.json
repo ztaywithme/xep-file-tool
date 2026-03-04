@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "updated_at": "2026-03-04T02:00:00Z",
+  "policy": { "default": "deny" },
+  "keys": [
+    { "value": "KEY-vK8PRW3uEWQEczmtiim1lcfmJpLtZiRO0O4c5Xh8rA9Uqzy2EGPSJYogLBnAG5H7", "expires_at": "2099-12-31T23:59:59Z" },
+    { "value": "KEY-5znkNC8F5bxaliPrTK7Ps7wYSRkDpSRQpotVbePhS4fP8uqkuxIbqnq8qAcBti0m" }
+  ]
+}
